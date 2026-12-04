@@ -139,5 +139,61 @@
     "file": null,
     "poster": "media/ridge-no-01-poster.jpg",
     "preview": "previews/ridge-no-01.mp4"
+  },
+  "review-desk": {
+    "width": 1280,
+    "height": 720,
+    "duration": 15.0,
+    "file": "media/review-desk.mp4",
+    "poster": "media/review-desk-poster.jpg",
+    "preview": "previews/review-desk.mp4"
+  },
+  "lighting-console": {
+    "width": 1280,
+    "height": 720,
+    "duration": 24.0,
+    "file": "media/lighting-console.mp4",
+    "poster": "media/lighting-console-poster.jpg",
+    "preview": "previews/lighting-console.mp4"
+  },
+  "one-strike": {
+    "width": 720,
+    "height": 1280,
+    "duration": 8.0,
+    "file": "media/one-strike.mp4",
+    "poster": "media/one-strike-poster.jpg",
+    "preview": "previews/one-strike.mp4"
+  },
+  "folded-light": {
+    "width": 720,
+    "height": 1280,
+    "duration": 9.0,
+    "file": "media/folded-light.mp4",
+    "poster": "media/folded-light-poster.jpg",
+    "preview": "previews/folded-light.mp4"
+  },
+  "sliding-case": {
+    "width": 720,
+    "height": 1280,
+    "duration": 8.0,
+    "file": "media/sliding-case.mp4",
+    "poster": "media/sliding-case-poster.jpg",
+    "preview": "previews/sliding-case.mp4"
+  },
+  "farline-the-line": {
+    "width": 1280,
+    "height": 720,
+    "duration": 25.458333,
+    "file": "media/farline-the-line.mp4",
+    "poster": "media/farline-the-line-poster.jpg",
+    "preview": "previews/farline-the-line.mp4"
+  },
+  "ray-ihh-ugc": {
+    "width": 720,
+    "height": 1280,
+    "duration": 16.5,
+    "file": "media/ray-ihh-ugc.mp4",
+    "poster": "media/ray-ihh-ugc-poster.jpg",
+    "preview": "previews/ray-ihh-ugc.mp4"
   }
 }

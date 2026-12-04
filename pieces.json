@@ -142,5 +142,61 @@
     "type": "Stoneware product launch",
     "kind": "video",
     "alt": "An ivory and forest-green stoneware mug with a raised mountain pattern and a square handle in window light."
+  },
+  {
+    "id": "review-desk",
+    "name": "Review Desk",
+    "description": "A 15-second launch video for a made-up approval tool. One click approves a cut and opens the share link. AI-accelerated concept demo, built in code.",
+    "type": "SaaS launch video",
+    "kind": "video",
+    "alt": "Review Desk concept demo: an approval card with a video thumbnail and an Approve button"
+  },
+  {
+    "id": "lighting-console",
+    "name": "Lighting Desk",
+    "description": "A 24-second launch video for a made-up lighting tool. Pick a preset, then drag to compare two looks from the same camera. AI-accelerated concept demo, built in code with Blender renders.",
+    "type": "SaaS launch video",
+    "kind": "video",
+    "alt": "Lighting Desk concept demo: a desk lamp split between a daylight look and a warm look"
+  },
+  {
+    "id": "one-strike",
+    "name": "One Strike",
+    "description": "One object turns in front of the camera. Crossed drumsticks become the shape of a hit, then a mark. An eight-second study by SPLPH.",
+    "type": "Percussion motion study",
+    "kind": "video",
+    "alt": "One Strike poster: a black S mark in a broken ring above the title and a red waveform"
+  },
+  {
+    "id": "folded-light",
+    "name": "Folded Light",
+    "description": "A nine-second study of a made-up desk lamp. A brass button goes down and the lamp lights up. AI-accelerated, modeled and rendered in Blender.",
+    "type": "3D product motion",
+    "kind": "video",
+    "alt": "Folded Light: a white desk lamp with a terracotta shade casting a warm circle of light"
+  },
+  {
+    "id": "sliding-case",
+    "name": "Sliding Case",
+    "description": "An eight-second study of a made-up case. The rigid lid slides along its rails and shows the lined tray. AI-accelerated, modeled and rendered in Blender.",
+    "type": "3D product motion",
+    "kind": "video",
+    "alt": "Sliding Case: a terracotta case with its silver lid slid halfway open"
+  },
+  {
+    "id": "farline-the-line",
+    "name": "Farline: The Line",
+    "description": "A 25-second spec film for a fictional engineering firm. An engineer looks at a finished viaduct, then at the valley before anything was built. AI-accelerated video with custom sound and score.",
+    "type": "Spec film",
+    "kind": "video",
+    "alt": "A concrete rail viaduct crosses a mountain valley below snowy peaks"
+  },
+  {
+    "id": "ray-ihh-ugc",
+    "name": "Ray for In Her Hand",
+    "description": "A 16-second UGC-style ad for In Her Hand, my own recipe towel shop. Pairs an AI presenter with a coded product tail showing a handwritten recipe card printed onto a tea towel.",
+    "type": "UGC product ad",
+    "kind": "video",
+    "alt": "A presenter in a green shirt holds a tea towel printed with a handwritten recipe in a kitchen"
   }
 ]
