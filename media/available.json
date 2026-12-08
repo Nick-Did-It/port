@@ -187,13 +187,5 @@
     "file": "media/farline-the-line.mp4",
     "poster": "media/farline-the-line-poster.jpg",
     "preview": "previews/farline-the-line.mp4"
-  },
-  "ray-ihh-ugc": {
-    "width": 720,
-    "height": 1280,
-    "duration": 16.5,
-    "file": "media/ray-ihh-ugc.mp4",
-    "poster": "media/ray-ihh-ugc-poster.jpg",
-    "preview": "previews/ray-ihh-ugc.mp4"
   }
 }

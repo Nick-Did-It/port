@@ -190,13 +190,5 @@
     "type": "Spec film",
     "kind": "video",
     "alt": "A concrete rail viaduct crosses a mountain valley below snowy peaks"
-  },
-  {
-    "id": "ray-ihh-ugc",
-    "name": "Ray for In Her Hand",
-    "description": "A 16-second UGC-style ad for In Her Hand, my own recipe towel shop. Pairs an AI presenter with a coded product tail showing a handwritten recipe card printed onto a tea towel.",
-    "type": "UGC product ad",
-    "kind": "video",
-    "alt": "A presenter in a green shirt holds a tea towel printed with a handwritten recipe in a kitchen"
   }
 ]
