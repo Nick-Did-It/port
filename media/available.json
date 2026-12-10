@@ -187,5 +187,13 @@
     "file": "media/farline-the-line.mp4",
     "poster": "media/farline-the-line-poster.jpg",
     "preview": "previews/farline-the-line.mp4"
+  },
+  "print-preview": {
+    "width": 1280,
+    "height": 720,
+    "duration": 18.0,
+    "file": "media/print-preview.mp4",
+    "poster": "media/print-preview-poster.jpg",
+    "preview": "previews/print-preview.mp4"
   }
 }

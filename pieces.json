@@ -190,5 +190,13 @@
     "type": "Spec film",
     "kind": "video",
     "alt": "A concrete rail viaduct crosses a mountain valley below snowy peaks"
+  },
+  {
+    "id": "print-preview",
+    "name": "Print Preview",
+    "description": "An 18-second storefront workflow video for In Her Hand. A handwritten recipe card moves into a print preview and a labeled digital towel mockup. AI-accelerated, built in code with Remotion and a custom sound mix.",
+    "type": "Storefront product video",
+    "kind": "video",
+    "alt": "Print Preview case study: a handwritten Farina Balls recipe card beside its clean print preview"
   }
 ]
