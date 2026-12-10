@@ -195,5 +195,21 @@
     "file": "media/print-preview.mp4",
     "poster": "media/print-preview-poster.jpg",
     "preview": "previews/print-preview.mp4"
+  },
+  "kova-sparkling": {
+    "width": 1080,
+    "height": 1920,
+    "duration": 15.0,
+    "file": "media/kova-sparkling.mp4",
+    "poster": "media/kova-sparkling-poster.jpg",
+    "preview": "previews/kova-sparkling.mp4"
+  },
+  "letter-one-by-one": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 30.0,
+    "file": "media/letter-one-by-one.mp4",
+    "poster": "media/letter-one-by-one-poster.jpg",
+    "preview": "previews/letter-one-by-one.mp4"
   }
 }

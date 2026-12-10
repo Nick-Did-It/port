@@ -198,5 +198,21 @@
     "type": "Storefront product video",
     "kind": "video",
     "alt": "Print Preview case study: a handwritten Farina Balls recipe card beside its clean print preview"
+  },
+  {
+    "id": "kova-sparkling",
+    "name": "KOVA Sparkling Botanical",
+    "description": "A 15-second vertical product ad for a fictional sparkling botanical drink. Three cans, chilled mist, a close-up pull-tab reveal, and grounded ice on travertine. AI-accelerated, modeled and rendered in Blender with custom sound and score.",
+    "type": "3D product ad",
+    "kind": "video",
+    "alt": "Three KOVA Sparkling Botanical cans on a warm travertine plinth with ice cubes and sunlit shadows"
+  },
+  {
+    "id": "letter-one-by-one",
+    "name": "Letter: One by One",
+    "description": "A 30-second independent spec for Letter Visitors. A flat webpage folds into 3D paper walls while visitors and agents move across each section to the beat. AI-accelerated, rendered in Blender with a custom score and tactile foley.",
+    "type": "SaaS launch video",
+    "kind": "video",
+    "alt": "Letter Visitors 3D paper-fold website model showing Home, Features, Pricing, and Docs sections with visitors"
   }
 ]
