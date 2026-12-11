@@ -128,14 +128,6 @@
     "alt": "3D product launch animation for the fictional Groove Deck concept"
   },
   {
-    "id": "animated-rain-tram",
-    "name": "Rain Tram",
-    "description": "A miniature night scene built in Blender. A tram arrives at a rain-lit platform, the doors open, and a passenger boards with a suitcase. The film ends on a wide station view with the tram at the platform.",
-    "type": "Game-world promotional sequence",
-    "kind": "video",
-    "alt": "Game-world promotional sequence for the fictional Rain Tram concept"
-  },
-  {
     "id": "ridge-no-01",
     "name": "Ridge No. 01",
     "description": "A launch film for a fictional stoneware mug. The slope of a snowy mountain matches the raised green glaze before a final scene by the winter window. AI-accelerated spec.",
@@ -158,14 +150,6 @@
     "type": "SaaS launch video",
     "kind": "video",
     "alt": "Lighting Desk concept demo: a desk lamp split between a daylight look and a warm look"
-  },
-  {
-    "id": "one-strike",
-    "name": "One Strike",
-    "description": "One object turns in front of the camera. Crossed drumsticks become the shape of a hit, then a mark. An eight-second study by SPLPH.",
-    "type": "Percussion motion study",
-    "kind": "video",
-    "alt": "One Strike poster: a black S mark in a broken ring above the title and a red waveform"
   },
   {
     "id": "folded-light",
@@ -210,9 +194,17 @@
   {
     "id": "letter-one-by-one",
     "name": "Letter: One by One",
-    "description": "A 30-second independent spec for Letter Visitors. A flat webpage folds into 3D paper walls while visitors and agents move across each section to the beat. AI-accelerated, rendered in Blender with a custom score and tactile foley.",
+    "description": "A 30-second independent spec for Letter Visitors. A flat webpage folds into 3D paper walls while little glowing visitors walk each section to the beat and scanner rovers read the page. AI-accelerated, rendered in Blender with a custom score and tactile foley.",
     "type": "SaaS launch video",
     "kind": "video",
     "alt": "Letter Visitors 3D paper-fold website model showing Home, Features, Pricing, and Docs sections with visitors"
+  },
+  {
+    "id": "nookry",
+    "name": "NOOKRY: Lose it in peace",
+    "description": "A 20-second spec ad for NOOKRY, a fictional brand of acoustic booths for open offices. Blocked in Blender first, then built as AI video to match, with the booth going silent from inside. AI-accelerated.",
+    "type": "Spec film",
+    "kind": "video",
+    "alt": "A woman shouts silently inside a black glass office booth while a coworker walks past without hearing"
   }
 ]

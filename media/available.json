@@ -124,14 +124,6 @@
     "poster": "media/animated-groove-deck-poster.jpg",
     "preview": "previews/animated-groove-deck.mp4"
   },
-  "animated-rain-tram": {
-    "width": 720,
-    "height": 900,
-    "duration": 10.0,
-    "file": null,
-    "poster": "media/animated-rain-tram-poster.jpg",
-    "preview": "previews/animated-rain-tram.mp4"
-  },
   "ridge-no-01": {
     "width": 1080,
     "height": 1920,
@@ -155,14 +147,6 @@
     "file": "media/lighting-console.mp4",
     "poster": "media/lighting-console-poster.jpg",
     "preview": "previews/lighting-console.mp4"
-  },
-  "one-strike": {
-    "width": 720,
-    "height": 1280,
-    "duration": 8.0,
-    "file": "media/one-strike.mp4",
-    "poster": "media/one-strike-poster.jpg",
-    "preview": "previews/one-strike.mp4"
   },
   "folded-light": {
     "width": 720,
@@ -211,5 +195,13 @@
     "file": "media/letter-one-by-one.mp4",
     "poster": "media/letter-one-by-one-poster.jpg",
     "preview": "previews/letter-one-by-one.mp4"
+  },
+  "nookry": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 20.0,
+    "file": "media/nookry.mp4",
+    "poster": "media/nookry-poster.jpg",
+    "preview": "previews/nookry.mp4"
   }
 }
