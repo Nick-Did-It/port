@@ -1,4 +1,4 @@
-# Nick Goergen's portfolio: videos, apps and automations
+# Nick's portfolio: videos, apps and automations
 
 > Nick makes short product ads, launch videos and music films using code, 3D animation and AI. He also builds web apps, scrapers and automations, and fixes AI-built apps that break once they go live.
 
