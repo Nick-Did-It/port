@@ -6,4 +6,5 @@
 - [Code and systems](https://port.nickdidit.net/#code): A members' practice app, request routing for small teams, a scraper with a ranked review board, and app rescue for AI-built apps.
 - [Upwork profile](https://www.upwork.com/freelancers/~016a59fef2b0e52da1): Freelance video, app and automation services and project inquiries.
 - [Hi I'm Nick on YouTube](https://www.youtube.com/@soulandthescale): Nick's music films and Shorts.
-- [About Nick](https://nickdidit.net/about/): Nick's music and practice work.
+- [Homebase](https://nickdidit.net/): White-label studio and operator homebase.
+- [The Soul & the Scale](https://thesoulandthescale.com/about/): Nick's music and practice work.
