@@ -7,14 +7,6 @@
     "poster": "media/amber-candle-film-v002-poster.jpg",
     "preview": "previews/amber-candle-film-v002.mp4"
   },
-  "afterhours-headphones-study-v001": {
-    "width": 720,
-    "height": 1280,
-    "duration": 12.0,
-    "file": null,
-    "poster": "media/afterhours-headphones-study-v001-poster.jpg",
-    "preview": "previews/afterhours-headphones-study-v001.mp4"
-  },
   "emberlea": {
     "width": 720,
     "height": 1280,
@@ -214,5 +206,13 @@
     "file": "media/two-waves.mp4",
     "poster": "media/two-waves-poster.jpg",
     "preview": "previews/two-waves.mp4"
+  },
+  "lens-builds-a-camera": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 8.4,
+    "file": "media/lens-builds-a-camera.mp4",
+    "poster": "media/lens-builds-a-camera-poster.jpg",
+    "preview": "previews/lens-builds-a-camera.mp4"
   }
 }

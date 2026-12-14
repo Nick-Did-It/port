@@ -8,14 +8,6 @@
     "alt": "Fictional Amber candle: amber glass jar with ivory lid in warm window light"
   },
   {
-    "id": "afterhours-headphones-study-v001",
-    "name": "Afterhours headphones (fictional product)",
-    "description": "A 12-second motion study for fictional headphones. AI-accelerated product concept, not a real product or client.",
-    "type": "Product launch",
-    "kind": "video",
-    "alt": "Fictional Afterhours headphones in silver and navy"
-  },
-  {
     "id": "emberlea",
     "name": "EMBERLEA",
     "description": "A fictional product carousel cut into a 15-second reel.",
@@ -214,5 +206,13 @@
     "type": "On-camera film",
     "kind": "video",
     "alt": "A hand drummer in a living room that turns into a moonlit lake"
+  },
+  {
+    "id": "lens-builds-a-camera",
+    "name": "OMVAEL O1: a lens builds a camera (made-up product)",
+    "description": "A 35 mm lens comes apart, then its parts build a camera. Modeled and rendered in Blender. AI-accelerated, not a real product or client.",
+    "type": "3D product motion",
+    "kind": "video",
+    "alt": "A black camera lens lifting apart into rings and glass, then its parts assembling into a small square camera on a stand"
   }
 ]
