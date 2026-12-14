@@ -7,14 +7,6 @@
     "poster": "media/amber-candle-film-v002-poster.jpg",
     "preview": "previews/amber-candle-film-v002.mp4"
   },
-  "opal-lighting-study-v002": {
-    "width": 720,
-    "height": 1280,
-    "duration": 16.0,
-    "file": null,
-    "poster": "media/opal-lighting-study-v002-poster.jpg",
-    "preview": "previews/opal-lighting-study-v002.mp4"
-  },
   "afterhours-headphones-study-v001": {
     "width": 720,
     "height": 1280,
@@ -22,11 +14,6 @@
     "file": null,
     "poster": "media/afterhours-headphones-study-v001-poster.jpg",
     "preview": "previews/afterhours-headphones-study-v001.mp4"
-  },
-  "amber-candle-study-v001": {
-    "width": 1080,
-    "height": 1920,
-    "file": "media/amber-candle-study-v001.webp"
   },
   "emberlea": {
     "width": 720,
@@ -108,14 +95,6 @@
     "poster": "media/blender-melt-poster.jpg",
     "preview": "previews/blender-melt.mp4"
   },
-  "showreel": {
-    "width": 720,
-    "height": 1280,
-    "duration": 29.583333,
-    "file": null,
-    "poster": "media/showreel-poster.jpg",
-    "preview": "previews/showreel.mp4"
-  },
   "animated-groove-deck": {
     "width": 720,
     "height": 900,
@@ -132,14 +111,6 @@
     "poster": "media/ridge-no-01-poster.jpg",
     "preview": "previews/ridge-no-01.mp4"
   },
-  "review-desk": {
-    "width": 1280,
-    "height": 720,
-    "duration": 15.0,
-    "file": "media/review-desk.mp4",
-    "poster": "media/review-desk-poster.jpg",
-    "preview": "previews/review-desk.mp4"
-  },
   "lighting-console": {
     "width": 1280,
     "height": 720,
@@ -155,14 +126,6 @@
     "file": "media/folded-light.mp4",
     "poster": "media/folded-light-poster.jpg",
     "preview": "previews/folded-light.mp4"
-  },
-  "sliding-case": {
-    "width": 720,
-    "height": 1280,
-    "duration": 8.0,
-    "file": "media/sliding-case.mp4",
-    "poster": "media/sliding-case-poster.jpg",
-    "preview": "previews/sliding-case.mp4"
   },
   "farline-the-line": {
     "width": 1280,
@@ -203,5 +166,53 @@
     "file": "media/nookry.mp4",
     "poster": "media/nookry-poster.jpg",
     "preview": "previews/nookry.mp4"
+  },
+  "eye-chart-lens": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 14.1,
+    "file": "media/eye-chart-lens.mp4",
+    "poster": "media/eye-chart-lens-poster.jpg",
+    "preview": "previews/eye-chart-lens.mp4"
+  },
+  "booking-drag-the-sun": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.1,
+    "file": "media/booking-drag-the-sun.mp4",
+    "poster": "media/booking-drag-the-sun-poster.jpg",
+    "preview": "previews/booking-drag-the-sun.mp4"
+  },
+  "house-gallery": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 11.2,
+    "file": "media/house-gallery.mp4",
+    "poster": "media/house-gallery-poster.jpg",
+    "preview": "previews/house-gallery.mp4"
+  },
+  "drum-comes-apart": {
+    "width": 1280,
+    "height": 720,
+    "duration": 16.6,
+    "file": "media/drum-comes-apart.mp4",
+    "poster": "media/drum-comes-apart-poster.jpg",
+    "preview": "previews/drum-comes-apart.mp4"
+  },
+  "before-they-meet": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 9.9,
+    "file": "media/before-they-meet.mp4",
+    "poster": "media/before-they-meet-poster.jpg",
+    "preview": "previews/before-they-meet.mp4"
+  },
+  "two-waves": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 15.5,
+    "file": "media/two-waves.mp4",
+    "poster": "media/two-waves-poster.jpg",
+    "preview": "previews/two-waves.mp4"
   }
 }

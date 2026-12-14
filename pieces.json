@@ -8,28 +8,12 @@
     "alt": "Fictional Amber candle: amber glass jar with ivory lid in warm window light"
   },
   {
-    "id": "opal-lighting-study-v002",
-    "name": "Opal lamp (fictional product)",
-    "description": "A 16-second campaign for a fictional walnut-and-glass lamp. AI-accelerated product concept, not a real product or client.",
-    "type": "Product launch",
-    "kind": "video",
-    "alt": "Fictional Opal lamp: frosted glass globe on a walnut base"
-  },
-  {
     "id": "afterhours-headphones-study-v001",
     "name": "Afterhours headphones (fictional product)",
     "description": "A 12-second motion study for fictional headphones. AI-accelerated product concept, not a real product or client.",
     "type": "Product launch",
     "kind": "video",
     "alt": "Fictional Afterhours headphones in silver and navy"
-  },
-  {
-    "id": "amber-candle-study-v001",
-    "name": "Amber candle (fictional product)",
-    "description": "A vertical poster for a fictional amber-glass candle. AI-accelerated product concept, not a real product or client.",
-    "type": "Product launch",
-    "kind": "image",
-    "alt": "Fictional Amber candle in an amber glass jar in warm light"
   },
   {
     "id": "emberlea",
@@ -112,14 +96,6 @@
     "alt": "Inflate, squish, melt, self-directed work"
   },
   {
-    "id": "showreel",
-    "name": "Showreel",
-    "description": "Thirty seconds of recent work cut to an original track.",
-    "type": "Showreel",
-    "kind": "video",
-    "alt": "Showreel, self-directed work"
-  },
-  {
     "id": "animated-groove-deck",
     "name": "Groove Deck",
     "description": "A fictional turntable launch built in Blender. The speed control starts the record, the needle lands, and the camera reveals the player and sleeve. Separate mechanism details and a held product view give the launch several useful edit points.",
@@ -136,14 +112,6 @@
     "alt": "An ivory and forest-green stoneware mug with a raised mountain pattern and a square handle in window light."
   },
   {
-    "id": "review-desk",
-    "name": "Review Desk",
-    "description": "A 15-second launch video for a made-up approval tool. One click approves a cut and opens the share link. AI-accelerated concept demo, built in code.",
-    "type": "SaaS launch video",
-    "kind": "video",
-    "alt": "Review Desk concept demo: an approval card with a video thumbnail and an Approve button"
-  },
-  {
     "id": "lighting-console",
     "name": "Lighting Desk",
     "description": "A 24-second launch video for a made-up lighting tool. Pick a preset, then drag to compare two looks from the same camera. AI-accelerated concept demo, built in code with Blender renders.",
@@ -158,14 +126,6 @@
     "type": "3D product motion",
     "kind": "video",
     "alt": "Folded Light: a white desk lamp with a terracotta shade casting a warm circle of light"
-  },
-  {
-    "id": "sliding-case",
-    "name": "Sliding Case",
-    "description": "An eight-second study of a made-up case. The rigid lid slides along its rails and shows the lined tray. AI-accelerated, modeled and rendered in Blender.",
-    "type": "3D product motion",
-    "kind": "video",
-    "alt": "Sliding Case: a terracotta case with its silver lid slid halfway open"
   },
   {
     "id": "farline-the-line",
@@ -206,5 +166,53 @@
     "type": "Spec film",
     "kind": "video",
     "alt": "A woman shouts silently inside a black glass office booth while a coworker walks past without hearing"
+  },
+  {
+    "id": "eye-chart-lens",
+    "name": "Eye chart lens (made-up optician)",
+    "description": "A 14-second ad for a made-up optician, built from type and one moving glass lens. AI-accelerated concept, coded in the browser. Not a real shop or client.",
+    "type": "Shop ad",
+    "kind": "video",
+    "alt": "A large eye-test chart with a glass lens sliding across it and bringing letters into focus"
+  },
+  {
+    "id": "booking-drag-the-sun",
+    "name": "Booking page (made-up sound studio)",
+    "description": "A 5-second booking page for a made-up sound studio. Drag the sun to pick a time, then tap a day. AI-accelerated, built in code. Not a real studio or client.",
+    "type": "Interface study",
+    "kind": "video",
+    "alt": "A booking page with a draggable sun that sets the time of day, then a calendar day being tapped"
+  },
+  {
+    "id": "house-gallery",
+    "name": "House gallery (made-up architect)",
+    "description": "A website for a made-up architect. Tap a house and it opens into its floor plan. AI-accelerated, built in code. Not a real firm or client.",
+    "type": "Interface study",
+    "kind": "video",
+    "alt": "An architect's gallery page where a tapped house opens into its floor plan"
+  },
+  {
+    "id": "drum-comes-apart",
+    "name": "Take 1 launch film: the drum comes apart",
+    "description": "A drummer drawn in points of light, then the bass drum comes apart in 3D. A 17-second excerpt of the Take 1 launch film. AI-accelerated, built in code and Blender.",
+    "type": "Launch film excerpt",
+    "kind": "video",
+    "alt": "A drummer made of points of light, then a bass drum separating into its parts"
+  },
+  {
+    "id": "before-they-meet",
+    "name": "Before They Meet (pre-vis and finished shot)",
+    "description": "A paper-cut scene, with its Blender staging above the finished shot. AI-accelerated.",
+    "type": "Pre-vis and finished shot",
+    "kind": "video",
+    "alt": "A paper-cut scene shown twice: a Blender staging view above the finished shot"
+  },
+  {
+    "id": "two-waves",
+    "name": "Two waves",
+    "description": "A living room turns into a moonlit lake while the hand drum plays. AI-accelerated.",
+    "type": "On-camera film",
+    "kind": "video",
+    "alt": "A hand drummer in a living room that turns into a moonlit lake"
   }
 ]
