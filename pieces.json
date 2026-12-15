@@ -214,5 +214,13 @@
     "type": "3D product motion",
     "kind": "video",
     "alt": "A black camera lens lifting apart into rings and glass, then its parts assembling into a small square camera on a stand"
+  },
+  {
+    "id": "nooscope",
+    "name": "Nooscope: an eye chart that does what it says (made-up optician)",
+    "description": "A 20-second film for an optician that does not exist. A glass lens crosses an eye chart and each word does what it says: blurry, upside down, split. The film is coded in the browser, with a harp score played in Serum. AI-accelerated, not a real client.",
+    "type": "Motion graphics",
+    "kind": "video",
+    "alt": "A glass lens crossing a red and green eye chart, then two lenses landing as spectacles on the two o's of the word nooscope"
   }
 ]

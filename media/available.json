@@ -214,5 +214,13 @@
     "file": "media/lens-builds-a-camera.mp4",
     "poster": "media/lens-builds-a-camera-poster.jpg",
     "preview": "previews/lens-builds-a-camera.mp4"
+  },
+  "nooscope": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 20.0,
+    "file": "media/nooscope.mp4",
+    "poster": "media/nooscope-poster.jpg",
+    "preview": "previews/nooscope.mp4"
   }
 }
