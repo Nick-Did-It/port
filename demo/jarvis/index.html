@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none';">
+  <title>nickdidit/Jarvis · Voice Demo</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d0e11;
+      --fg: #f3efe6;
+      --muted: #9aa0ad;
+      --line: rgba(243, 239, 230, 0.12);
+      --accent: #d48252;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 20px 16px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    h1 span {
+      color: var(--accent);
+      font-family: "SF Mono", ui-monospace, Menlo, monospace;
+      font-weight: 500;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .stage {
+      width: 100%;
+      background: #000;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 18px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    a {
+      color: var(--fg);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(243, 239, 230, 0.28);
+      padding-bottom: 1px;
+    }
+    a:hover {
+      border-bottom-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span>nickdidit/Jarvis</span> · Real-time voice demo</h1>
+      <span class="meta">v0.2.5 · 80 seconds · macOS Apple Silicon</span>
+    </header>
+    <div class="stage">
+      <video controls playsinline preload="metadata" poster="poster.jpg">
+        <source src="jarvis-demo.mp4" type="video/mp4">
+        Your browser does not support HTML5 video. <a href="jarvis-demo.mp4">Download the MP4</a>.
+      </video>
+    </div>
+    <footer>
+      <span>Local-first menu-bar voice assistant for macOS.</span>
+      <nav>
+        <a href="https://github.com/Nick-Did-It/jarvis">GitHub repo</a>
+        <a href="jarvis-demo.mp4" download="jarvis-demo.mp4">Download MP4</a>
+        <a href="https://port.nickdidit.net/">More work</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
