@@ -160,14 +160,6 @@
     "alt": "A woman loses it silently inside a black glass office booth while a coworker walks past outside"
   },
   {
-    "id": "eye-chart-lens",
-    "name": "Eye chart lens (made-up optician)",
-    "description": "A 14-second ad for a made-up optician, built from type and one moving glass lens. AI-accelerated concept, coded in the browser. Not a real shop or client.",
-    "type": "Shop ad",
-    "kind": "video",
-    "alt": "A large eye-test chart with a glass lens sliding across it and bringing letters into focus"
-  },
-  {
     "id": "booking-drag-the-sun",
     "name": "Booking page (made-up sound studio)",
     "description": "A 5-second booking page for a made-up sound studio. Drag the sun to pick a time, then tap a day. AI-accelerated, built in code. Not a real studio or client.",

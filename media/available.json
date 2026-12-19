@@ -159,14 +159,6 @@
     "poster": "media/nookry-poster.jpg",
     "preview": "previews/nookry.mp4"
   },
-  "eye-chart-lens": {
-    "width": 1920,
-    "height": 1080,
-    "duration": 14.1,
-    "file": "media/eye-chart-lens.mp4",
-    "poster": "media/eye-chart-lens-poster.jpg",
-    "preview": "previews/eye-chart-lens.mp4"
-  },
   "booking-drag-the-sun": {
     "width": 1920,
     "height": 1080,

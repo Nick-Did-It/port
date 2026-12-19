@@ -1,6 +1,6 @@
 'use strict';
 // Best first; anything not listed follows in pieces.json order.
-const ORDER = ['keyslot-paul', 'nookry', 'jarvis-release-film', 'eye-chart-lens', 'eros-and-erotica', 'lens-builds-a-camera', 'nooscope', 'soul-scale', 'booking-drag-the-sun', 'chiral', 'room-that-assembles', 'house-gallery', 'farline-the-line', 'drum-comes-apart', 'before-they-meet', 'kova-sparkling', 'two-waves', 'letter-one-by-one', 'print-preview', 'lighting-console', 'folded-light', 'animated-groove-deck', 'ridge-no-01', 'emberlea', 'amber-candle-film-v002', 'morning-grind', 'night-run', 'visualizer', 'skincare', 'soccer', 'boomerock', 'blender-melt'];
+const ORDER = ['keyslot-paul', 'nookry', 'jarvis-release-film', 'eros-and-erotica', 'lens-builds-a-camera', 'nooscope', 'soul-scale', 'booking-drag-the-sun', 'chiral', 'room-that-assembles', 'house-gallery', 'farline-the-line', 'drum-comes-apart', 'before-they-meet', 'kova-sparkling', 'two-waves', 'letter-one-by-one', 'print-preview', 'lighting-console', 'folded-light', 'animated-groove-deck', 'ridge-no-01', 'emberlea', 'amber-candle-film-v002', 'morning-grind', 'night-run', 'visualizer', 'skincare', 'soccer', 'boomerock', 'blender-melt'];
 const $ = s => document.querySelector(s);
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
 let works = [];
