@@ -222,5 +222,13 @@
     "file": "media/nooscope.mp4",
     "poster": "media/nooscope-poster.jpg",
     "preview": "previews/nooscope.mp4"
+  },
+  "keyslot-paul": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 30.0,
+    "file": "media/keyslot-paul.mp4",
+    "poster": "media/keyslot-paul-poster.jpg",
+    "preview": "previews/keyslot-paul.mp4"
   }
 }

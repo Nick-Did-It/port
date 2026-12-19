@@ -222,5 +222,13 @@
     "type": "Motion graphics",
     "kind": "video",
     "alt": "A glass lens crossing a red and green eye chart, then two lenses landing as spectacles on the two o's of the word nooscope"
+  },
+  {
+    "id": "keyslot-paul",
+    "name": "KEYSLOT: Paul (made-up product)",
+    "type": "Spec film",
+    "kind": "video",
+    "description": "A 30-second comedy spec ad for Keyslot, a made-up team password vault. Payroll needs a two-factor code from an ex-coworker who left for a boat, so the office plays rock-paper-scissors to avoid calling him. AI-accelerated video with custom UI, sound design, and sonic logo. Not a real company or client.",
+    "alt": "Four coworkers around an oak conference table playing rock-paper-scissors over closed laptops to decide who has to call their former coworker"
   }
 ]
