@@ -154,7 +154,7 @@
   "nookry": {
     "width": 1920,
     "height": 1080,
-    "duration": 20.0,
+    "duration": 23.5,
     "file": "media/nookry.mp4",
     "poster": "media/nookry-poster.jpg",
     "preview": "previews/nookry.mp4"
@@ -230,5 +230,13 @@
     "file": "media/keyslot-paul.mp4",
     "poster": "media/keyslot-paul-poster.jpg",
     "preview": "previews/keyslot-paul.mp4"
+  },
+  "jarvis-release-film": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 80.0,
+    "file": "media/jarvis-release-film.mp4",
+    "poster": "media/jarvis-release-film-poster.jpg",
+    "preview": "previews/jarvis-release-film.mp4"
   }
 }

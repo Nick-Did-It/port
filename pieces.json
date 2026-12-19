@@ -154,10 +154,10 @@
   {
     "id": "nookry",
     "name": "NOOKRY: Lose it in peace",
-    "description": "A 20-second spec ad for NOOKRY, a fictional brand of acoustic booths for open offices. Blocked in Blender first, then built as AI video to match, with the booth going silent from inside. AI-accelerated.",
     "type": "Spec film",
     "kind": "video",
-    "alt": "A woman shouts silently inside a black glass office booth while a coworker walks past without hearing"
+    "description": "A 24-second spec ad for NOOKRY, a made-up brand of acoustic privacy-glass booths for open offices. A coworker walks past while she loses it inside the booth, then she taps the glass to frost it opaque and walks back out calm. AI-accelerated video with custom sound design. Not a real company or client.",
+    "alt": "A woman loses it silently inside a black glass office booth while a coworker walks past outside"
   },
   {
     "id": "eye-chart-lens",
@@ -230,5 +230,13 @@
     "kind": "video",
     "description": "A 30-second comedy spec ad for Keyslot, a made-up team password vault. Payroll needs a two-factor code from an ex-coworker who left for a boat, so the office plays rock-paper-scissors to avoid calling him. AI-accelerated video with custom UI, sound design, and sonic logo. Not a real company or client.",
     "alt": "Four coworkers around an oak conference table playing rock-paper-scissors over closed laptops to decide who has to call their former coworker"
+  },
+  {
+    "id": "jarvis-release-film",
+    "name": "Jarvis v0.2.5: Real-Time Voice",
+    "type": "Product film",
+    "kind": "video",
+    "description": "An 80-second live release film for Jarvis, a pure-Swift macOS voice assistant with zero third-party packages. Recorded hands-free while playing acoustic guitar, switching between Ableton Live and coding threads by voice. Open-source project at github.com/Nick-Did-It/jarvis.",
+    "alt": "Split screen showing acoustic guitar playback on the left and Ableton Live with the Jarvis voice bar listening on the right"
   }
 ]
